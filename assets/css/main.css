@@ -1,0 +1,86 @@
+/* 全体 */
+body {
+  font-family: "Rounded Mplus 1c", sans-serif;
+  background: #fff5f8;
+}
+
+/* カウンターカード */
+.counter {
+  width: 300px;
+  margin: 80px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* 数字 */
+.count {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #ff6b9a;
+}
+
+/* ボタン共通 */
+.buttons button {
+  position: relative;
+  margin: 8px;
+  padding: 12px 22px;
+
+  border: none;
+  border-radius: 999px;
+
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+
+  background: linear-gradient(135deg, #ff9acb, #ff6fa1);
+  box-shadow:
+    0 6px 0 #e85c8b,
+    0 10px 18px rgba(255, 105, 160, 0.4);
+
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    filter 0.2s ease;
+}
+
+/* ホバー：ふわっと */
+.buttons button:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.05);
+}
+
+/* クリック：ぷにっ */
+.buttons button:active {
+  transform: translateY(3px) scale(0.96);
+  box-shadow:
+    0 3px 0 #e85c8b,
+    0 5px 10px rgba(255, 105, 160, 0.3);
+}
+
+/* ＋ボタンだけ少し目立たせる */
+.buttons button:first-child {
+  background: linear-gradient(135deg, #a18cff, #7b6cff);
+  box-shadow:
+    0 6px 0 #5f55c8,
+    0 10px 18px rgba(140, 120, 255, 0.4);
+}
+
+/* −ボタン */
+.buttons button:nth-child(2) {
+  background: linear-gradient(135deg, #ffb3b3, #ff7b7b);
+  box-shadow:
+    0 6px 0 #d96464,
+    0 10px 18px rgba(255, 120, 120, 0.4);
+}
+
+/* Reset */
+.buttons button:last-child {
+  background: linear-gradient(135deg, #cccccc, #aaaaaa);
+  box-shadow:
+    0 6px 0 #888,
+    0 10px 18px rgba(0, 0, 0, 0.2);
+}
